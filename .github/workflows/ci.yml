@@ -39,8 +39,7 @@ jobs:
       - name: Run tests with coverage
         run: |
           python -m pytest -v \
-            --cov=src \
-            --cov-branch \
+            --cov \
             --cov-report=term-missing \
             --cov-report=xml:coverage.xml
 
